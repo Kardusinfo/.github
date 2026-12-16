@@ -47,6 +47,12 @@
 | `sitea-mobile` | `Dart` | Seagate data management mobile application |
 | `kardusinfo-brand-system` | `Design` | Brand guidelines, tokens, and visual assets |
 
+## How We Work
+
+- **Upfront Scope & Timelines:** We state clearly what can ship in the first milestone, what trade-offs exist, and what costs to expect before writing code.
+- **Direct Engineering Access:** You work directly with the engineers building your system—weekly working demos, open progress tracking, and plain-language updates.
+- **Full Ownership Handover:** Clean repositories, documented architecture, and reproducible CI/CD pipelines that your team can own and run independently.
+
 ## Engineering Standards
 
 - **Mobile Security (Anti-REA):** `flutter_secure_storage`, SSL pinning, `--obfuscate`, `FLAG_SECURE`, and release-gate checks.
