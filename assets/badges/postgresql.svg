@@ -1,0 +1,5 @@
+<svg width="136" height="36" viewBox="0 0 136 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.6" y="0.6" width="134.8" height="34.8" rx="17.4" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
+  <ellipse cx="21" cy="14" rx="6" ry="2.5" stroke="#4F46E5" stroke-width="1.5" fill="none"/><path d="M15 14V22C15 23.4 17.7 24.5 21 24.5C24.3 24.5 27 23.4 27 22V14" stroke="#4F46E5" stroke-width="1.5" fill="none"/>
+  <text x="35" y="22.5" fill="#0B0D21" font-family="'Google Sans', system-ui, sans-serif" font-size="13" font-weight="600">PostgreSQL</text>
+</svg>
