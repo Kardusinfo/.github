@@ -29,16 +29,14 @@
   </g>
 
   <text x="148" y="98" fill="#0B0D21" font-family="'Quicksand', 'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">Kardusinfo</text>
-  <text x="148" y="128" fill="#334155" font-family="'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="400">Software Engineering Studio — Mobile, Core APIs &amp; AI Systems</text>
+  <text x="148" y="128" fill="#334155" font-family="'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="400">Business Digitalization Partner — EO, Travel, Property &amp; UMKM</text>
 
   <!-- Right: Immersive Floating Mindmap (no outer card) -->
   <g transform="translate(760, 34)">
-    <!-- Soft ambient connector glow -->
     <path d="M 96 76 C 148 76, 148 26, 204 26" stroke="#C7D2FE" stroke-width="2" fill="none" stroke-linecap="round"/>
     <path d="M 96 76 C 140 76, 160 76, 204 76" stroke="#6366F1" stroke-width="2" fill="none" stroke-linecap="round"/>
     <path d="M 96 76 C 148 76, 148 126, 204 126" stroke="#C7D2FE" stroke-width="2" fill="none" stroke-linecap="round"/>
 
-    <!-- Connection anchor dots -->
     <circle cx="96" cy="76" r="3.5" fill="#6366F1"/>
     <circle cx="204" cy="26" r="3" fill="#3730A3"/>
     <circle cx="204" cy="76" r="3" fill="#6366F1"/>
@@ -53,29 +51,28 @@
     </g>
     <text x="48" y="80" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12.5" font-weight="600">Studio</text>
 
-    <!-- Branch 1: Flutter & Web -->
+    <!-- Branch 1: EO & Ticketing (Ticket icon) -->
     <rect x="204" y="10" width="168" height="32" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
     <g transform="translate(218, 19)" stroke="#3730A3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <rect x="2" y="1" width="10" height="13" rx="2"/>
-      <line x1="6" y1="11.5" x2="8" y2="11.5"/>
+      <rect x="1" y="2" width="12" height="10" rx="2"/>
+      <line x1="5" y1="2" x2="5" y2="12"/>
     </g>
-    <text x="238" y="30" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="500">Flutter &amp; Web</text>
+    <text x="238" y="30" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="500">EO &amp; Ticketing</text>
 
-    <!-- Branch 2: Go & Rust APIs -->
+    <!-- Branch 2: Travel & Property (Compass icon) -->
     <rect x="204" y="60" width="168" height="32" rx="16" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.4"/>
     <g transform="translate(218, 69)" stroke="#6366F1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <polyline points="4 4 1 7 4 10"/>
-      <polyline points="10 4 13 7 10 10"/>
-      <line x1="8" y1="2.5" x2="6" y2="11.5"/>
+      <circle cx="7" cy="7" r="5.5"/>
+      <polygon points="9.5 4.5 8 8 4.5 9.5 6 6 9.5 4.5"/>
     </g>
-    <text x="238" y="80" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="600">Go &amp; Rust APIs</text>
+    <text x="238" y="80" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="600">Travel &amp; Property</text>
 
-    <!-- Branch 3: AI Workflows -->
+    <!-- Branch 3: UMKM & Automation (Spark icon) -->
     <rect x="204" y="110" width="168" height="32" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
     <g transform="translate(218, 119)" stroke="#4F46E5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
       <path d="M7 1L8.5 5.5L13 7L8.5 8.5L7 13L5.5 8.5L1 7L5.5 5.5L7 1Z"/>
     </g>
-    <text x="238" y="130" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="500">AI Workflows</text>
+    <text x="238" y="130" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="500">UMKM &amp; Automation</text>
   </g>
 
   <!-- Bottom metadata bar -->
