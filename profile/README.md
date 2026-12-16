@@ -1,5 +1,16 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/header.svg?v=3" alt="Kardusinfo" width="100%" />
+  <img src="https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/header.svg?v=4" alt="Kardusinfo" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Flutter-0B0D21?style=flat-square&logo=flutter&logoColor=A5B4FC" alt="Flutter" />
+  <img src="https://img.shields.io/badge/Dart-0B0D21?style=flat-square&logo=dart&logoColor=A5B4FC" alt="Dart" />
+  <img src="https://img.shields.io/badge/Go-0B0D21?style=flat-square&logo=go&logoColor=A5B4FC" alt="Go" />
+  <img src="https://img.shields.io/badge/Rust-0B0D21?style=flat-square&logo=rust&logoColor=A5B4FC" alt="Rust" />
+  <img src="https://img.shields.io/badge/TypeScript-3730A3?style=flat-square&logo=typescript&logoColor=FFFFFF" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/Next.js-3730A3?style=flat-square&logo=nextdotjs&logoColor=FFFFFF" alt="Next.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4F46E5?style=flat-square&logo=postgresql&logoColor=FFFFFF" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Gemini_AI-6366F1?style=flat-square&logo=googlegemini&logoColor=FFFFFF" alt="Gemini AI" />
 </p>
 
 **Kardusinfo** is a software engineering partner for companies looking to digitalize operations, optimize existing systems, and ship reliable web, mobile, and AI-assisted workflows.
