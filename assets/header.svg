@@ -29,7 +29,7 @@
   </g>
 
   <text x="148" y="98" fill="#0B0D21" font-family="'Quicksand', 'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">Kardusinfo</text>
-  <text x="148" y="128" fill="#334155" font-family="'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="400">Engineering Partner · Transparent Delivery · Built for Long-Term Continuity</text>
+  <text x="148" y="128" fill="#334155" font-family="'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="400">Engineering Partner for High-Scale Digital Systems</text>
 
   <!-- Right: Orbital Space Mindmap (staggered, asymmetric, no outer card) -->
   <g transform="translate(730, 26)">
@@ -97,7 +97,7 @@
 
   <rect x="492" y="228" width="60" height="28" rx="14" fill="#EEF2FF" stroke="#C7D2FE"/>
   <text x="522" y="246" text-anchor="middle" fill="#3730A3" font-family="'Google Sans', system-ui, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.5">FOCUS</text>
-  <text x="566" y="246" fill="#0B0D21" font-family="'Google Sans', system-ui, sans-serif" font-size="13" font-weight="500">Digitalization · Adaptive Systems · Immersive UI/UX · AI</text>
+  <text x="566" y="246" fill="#0B0D21" font-family="'Google Sans', system-ui, sans-serif" font-size="13" font-weight="500">Transparent Delivery · Long-Term Continuity · Adaptive Systems</text>
 
   <rect x="996" y="226" width="140" height="32" rx="16" fill="#3730A3"/>
   <text x="1066" y="246" text-anchor="middle" fill="#FFFFFF" font-family="'Google Sans', system-ui, sans-serif" font-size="12.5" font-weight="600">kardusinfo.com</text>
