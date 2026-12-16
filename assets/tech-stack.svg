@@ -3,7 +3,7 @@
   <!-- Pill 1: Flutter -->
   <g transform="translate(88, 12)">
     <rect width="108" height="36" rx="18" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
-    <path d="M22 12L14 20L16.5 22.5L27 12H22ZM22 20.5L18 24.5L22 28.5H27L23 24.5L27 20.5H22Z" fill="#3730A3"/>
+    <path d="M22 12L14 20L16.5 22.5L27 12H22ZM22 20.5L18 24.5L22 28.5H27L23 24.5L27 20.5H22Z" transform="translate(0, -2.25)" fill="#3730A3"/>
     <text x="36" y="22.5" fill="#0B0D21" font-family="'Google Sans', system-ui, sans-serif" font-size="13" font-weight="600">Flutter</text>
   </g>
 
