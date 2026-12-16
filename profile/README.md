@@ -25,7 +25,7 @@
 </p>
 
 <details>
-  <summary><img src="https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/expand-standards.svg?v=2" alt="Engineering Standards & Collaboration" height="36" align="absmiddle" /></summary>
+  <summary><strong>Engineering Standards &amp; Collaboration</strong></summary>
 
 ### How We Work
 - **Upfront Scope & Timelines:** We state clearly what can ship in the first milestone, what trade-offs exist, and what costs to expect before writing code.
