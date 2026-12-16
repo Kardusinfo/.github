@@ -1,5 +1,5 @@
-<svg width="84" height="36" viewBox="0 0 84 36" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect x="0.6" y="0.6" width="82.8" height="34.8" rx="17.4" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
-  <circle cx="20" cy="18" r="4" fill="#6366F1"/>
-  <text x="32" y="22.5" fill="#0B0D21" font-family="'Google Sans', system-ui, sans-serif" font-size="13" font-weight="600">Dart</text>
+<svg width="94" height="36" viewBox="0 0 94 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.6" y="0.6" width="92.8" height="34.8" rx="17.4" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
+  <path d="M16 14L23 11L27 15V23L21 26L15 20L16 14Z" fill="#6366F1"/>
+  <text x="35" y="22.5" fill="#0B0D21" font-family="'Google Sans', system-ui, sans-serif" font-size="13" font-weight="600">Dart</text>
 </svg>
