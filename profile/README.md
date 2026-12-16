@@ -50,6 +50,8 @@
 ## How We Work
 
 - **Upfront Scope & Timelines:** We state clearly what can ship in the first milestone, what trade-offs exist, and what costs to expect before writing code.
+- **Adaptive to Business Changes:** Priorities shift as markets move or launch dates approach. We structure codebases and sprint scopes so changes land cleanly without full rewrites.
+- **Built for Long-Term Continuity:** We treat your system's uptime, security, and maintainability like our own business—avoiding fragile shortcuts that create debt after launch.
 - **Direct Engineering Access:** You work directly with the engineers building your system—weekly working demos, open progress tracking, and plain-language updates.
 - **Full Ownership Handover:** Clean repositories, documented architecture, and reproducible CI/CD pipelines that your team can own and run independently.
 
