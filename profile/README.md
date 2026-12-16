@@ -45,3 +45,4 @@
 
 - **Website:** [kardusinfo.com](https://kardusinfo.com)
 - **Email:** [kardusinfo.com@gmail.com](mailto:kardusinfo.com@gmail.com)
+- **Socials:** [Dribbble](https://dribbble.com/kardusinfo) · [Instagram](https://www.instagram.com/kardusinfo_/) · [Facebook](https://www.facebook.com/kardusinfo/) · [YouTube](https://www.youtube.com/@kardusinfoindonesia2075/videos)
