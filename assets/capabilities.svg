@@ -1,27 +1,27 @@
 <svg width="1200" height="220" viewBox="0 0 1200 220" fill="none" xmlns="http://www.w3.org/2000/svg">
-  <rect width="1200" height="220" rx="14" fill="#0B0D21" stroke="#1E234A"/>
+  <rect width="1200" height="220" rx="14" fill="#F7F8FC" stroke="#C7D2FE"/>
 
   <!-- Card 1: Mobile & Cross-Platform -->
-  <rect x="24" y="24" width="368" height="172" rx="12" fill="#151836" stroke="#262B54"/>
-  <text x="48" y="60" fill="#6366F1" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">01 / MOBILE &amp; CLIENT</text>
-  <text x="48" y="92" fill="#FFFFFF" font-family="'Quicksand', 'Google Sans', -apple-system, sans-serif" font-size="19" font-weight="600">Flutter &amp; Modern Web</text>
-  <text x="48" y="122" fill="#CBD5E1" font-family="'Google Sans', -apple-system, sans-serif" font-size="13">Production iOS, Android, and web apps</text>
-  <text x="48" y="142" fill="#CBD5E1" font-family="'Google Sans', -apple-system, sans-serif" font-size="13">with Anti-REA security and offline sync.</text>
-  <text x="48" y="174" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Dart · TypeScript · Next.js · Drift</text>
+  <rect x="24" y="24" width="368" height="172" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="48" y="60" fill="#3730A3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">01 / MOBILE &amp; CLIENT</text>
+  <text x="48" y="92" fill="#0B0D21" font-family="'Quicksand', 'Google Sans', -apple-system, sans-serif" font-size="19" font-weight="600">Flutter &amp; Modern Web</text>
+  <text x="48" y="122" fill="#334155" font-family="'Google Sans', -apple-system, sans-serif" font-size="13">Production iOS, Android, and web apps</text>
+  <text x="48" y="142" fill="#334155" font-family="'Google Sans', -apple-system, sans-serif" font-size="13">with Anti-REA security and offline sync.</text>
+  <text x="48" y="174" fill="#4F46E5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Dart · TypeScript · Next.js · Drift</text>
 
   <!-- Card 2: Backend & Infrastructure -->
-  <rect x="416" y="24" width="368" height="172" rx="12" fill="#151836" stroke="#262B54"/>
-  <text x="440" y="60" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">02 / BACKEND &amp; CORE</text>
-  <text x="440" y="92" fill="#FFFFFF" font-family="'Quicksand', 'Google Sans', -apple-system, sans-serif" font-size="19" font-weight="600">Go &amp; Rust Services</text>
-  <text x="440" y="122" fill="#CBD5E1" font-family="'Google Sans', -apple-system, sans-serif" font-size="13">Low-latency APIs for ticketing, booking,</text>
-  <text x="440" y="142" fill="#CBD5E1" font-family="'Google Sans', -apple-system, sans-serif" font-size="13">and multi-tenant enterprise platforms.</text>
-  <text x="440" y="174" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Go · Rust · PostgreSQL · Redis</text>
+  <rect x="416" y="24" width="368" height="172" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="440" y="60" fill="#3730A3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">02 / BACKEND &amp; CORE</text>
+  <text x="440" y="92" fill="#0B0D21" font-family="'Quicksand', 'Google Sans', -apple-system, sans-serif" font-size="19" font-weight="600">Go &amp; Rust Services</text>
+  <text x="440" y="122" fill="#334155" font-family="'Google Sans', -apple-system, sans-serif" font-size="13">Low-latency APIs for ticketing, booking,</text>
+  <text x="440" y="142" fill="#334155" font-family="'Google Sans', -apple-system, sans-serif" font-size="13">and multi-tenant enterprise platforms.</text>
+  <text x="440" y="174" fill="#4F46E5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Go · Rust · PostgreSQL · Redis</text>
 
   <!-- Card 3: AI & Automation -->
-  <rect x="808" y="24" width="368" height="172" rx="12" fill="#151836" stroke="#262B54"/>
-  <text x="832" y="60" fill="#818CF8" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">03 / AI &amp; AUTOMATION</text>
-  <text x="832" y="92" fill="#FFFFFF" font-family="'Quicksand', 'Google Sans', -apple-system, sans-serif" font-size="19" font-weight="600">Agentic Workflows</text>
-  <text x="832" y="122" fill="#CBD5E1" font-family="'Google Sans', -apple-system, sans-serif" font-size="13">Domain-specific AI assistants, WhatsApp</text>
-  <text x="832" y="142" fill="#CBD5E1" font-family="'Google Sans', -apple-system, sans-serif" font-size="13">channels, and internal engineering skills.</text>
-  <text x="832" y="174" fill="#A5B4FC" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Gemini · MCP · Python · CI/CD</text>
+  <rect x="808" y="24" width="368" height="172" rx="12" fill="#FFFFFF" stroke="#E2E8F0"/>
+  <text x="832" y="60" fill="#3730A3" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="600">03 / AI &amp; AUTOMATION</text>
+  <text x="832" y="92" fill="#0B0D21" font-family="'Quicksand', 'Google Sans', -apple-system, sans-serif" font-size="19" font-weight="600">Agentic Workflows</text>
+  <text x="832" y="122" fill="#334155" font-family="'Google Sans', -apple-system, sans-serif" font-size="13">Domain-specific AI assistants, WhatsApp</text>
+  <text x="832" y="142" fill="#334155" font-family="'Google Sans', -apple-system, sans-serif" font-size="13">channels, and internal engineering skills.</text>
+  <text x="832" y="174" fill="#4F46E5" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12">Gemini · MCP · Python · CI/CD</text>
 </svg>
