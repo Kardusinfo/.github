@@ -19,12 +19,13 @@
   <!-- Top accent rule -->
   <rect x="0" y="0" width="1200" height="3" fill="url(#ki-accent)"/>
 
-  <!-- Geometric mark: Royal Indigo -->
-  <g transform="translate(72, 84)">
-    <rect x="0" y="0" width="56" height="56" rx="14" fill="#151836" stroke="#3730A3" stroke-width="1.5"/>
-    <path d="M16 18L28 11L40 18V32L28 39L16 32V18Z" stroke="#6366F1" stroke-width="2" stroke-linejoin="round"/>
-    <path d="M16 18L28 25L40 18" stroke="#A5B4FC" stroke-width="2" stroke-linejoin="round"/>
-    <path d="M28 25V39" stroke="#6366F1" stroke-width="2" stroke-linejoin="round"/>
+  <!-- Official Kardusinfo Logo Mark -->
+  <g transform="translate(72, 80)">
+    <rect x="0" y="0" width="64" height="64" rx="16" fill="#151836" stroke="#3730A3" stroke-width="1.5"/>
+    <g transform="translate(8, 8) scale(0.375)">
+      <path d="M 20 30 A 10 10 0 0 1 40 30 L 40 58 C 40 66 44 68 50 62 L 91 21 A 10 10 0 0 1 105 35 L 37 103 A 10 10 0 0 1 20 96 Z" fill="#6366F1"/>
+      <path d="M 91 75 L 105 89 A 10 10 0 0 1 91 103 L 77 89 A 10 10 0 0 1 91 75 Z" fill="#A5B4FC"/>
+    </g>
   </g>
 
   <!-- Wordmark & Tagline -->
