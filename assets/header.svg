@@ -49,30 +49,30 @@
       <path d="M 20 30 A 10 10 0 0 1 40 30 L 40 58 C 40 66 44 68 50 62 L 91 21 A 10 10 0 0 1 105 35 L 37 103 A 10 10 0 0 1 20 96 Z" fill="#3730A3"/>
       <path d="M 91 75 L 105 89 A 10 10 0 0 1 91 103 L 77 89 A 10 10 0 0 1 91 75 Z" fill="#6366F1"/>
     </g>
-    <text x="48" y="80" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12.5" font-weight="600">Studio</text>
+    <text x="48" y="80" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12.5" font-weight="600">KStudio</text>
 
-    <!-- Branch 1: EO & Ticketing (Ticket icon) -->
+    <!-- Branch 1: Digitalize Business (Briefcase/Building icon) -->
     <rect x="204" y="10" width="168" height="32" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
     <g transform="translate(218, 19)" stroke="#3730A3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <rect x="1" y="2" width="12" height="10" rx="2"/>
-      <line x1="5" y1="2" x2="5" y2="12"/>
+      <rect x="1" y="3.5" width="12" height="9" rx="2"/>
+      <path d="M5 3.5V2a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v1.5"/>
     </g>
-    <text x="238" y="30" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="500">EO &amp; Ticketing</text>
+    <text x="238" y="30" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="500">Digitalize Business</text>
 
-    <!-- Branch 2: Travel & Property (Compass icon) -->
+    <!-- Branch 2: Immersive UI/UX (Layers/Spark icon) -->
     <rect x="204" y="60" width="168" height="32" rx="16" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.4"/>
     <g transform="translate(218, 69)" stroke="#6366F1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
-      <circle cx="7" cy="7" r="5.5"/>
-      <polygon points="9.5 4.5 8 8 4.5 9.5 6 6 9.5 4.5"/>
+      <polygon points="7 1 13 4.5 7 8 1 4.5 7 1"/>
+      <polyline points="1 9.5 7 13 13 9.5"/>
     </g>
-    <text x="238" y="80" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="600">Travel &amp; Property</text>
+    <text x="238" y="80" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="600">Immersive UI/UX</text>
 
-    <!-- Branch 3: UMKM & Automation (Spark icon) -->
+    <!-- Branch 3: AI Workflows (Spark icon) -->
     <rect x="204" y="110" width="168" height="32" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
     <g transform="translate(218, 119)" stroke="#4F46E5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
       <path d="M7 1L8.5 5.5L13 7L8.5 8.5L7 13L5.5 8.5L1 7L5.5 5.5L7 1Z"/>
     </g>
-    <text x="238" y="130" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="500">UMKM &amp; Automation</text>
+    <text x="238" y="130" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="500">AI Workflows</text>
   </g>
 
   <!-- Bottom metadata bar -->
