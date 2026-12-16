@@ -1,0 +1,5 @@
+<svg width="94" height="36" viewBox="0 0 94 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.6" y="0.6" width="92.8" height="34.8" rx="17.4" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
+  <path d="M21 10.5L23.1 14.8L27.8 15.5L24.4 18.8L25.2 23.5L21 21.3L16.8 23.5L17.6 18.8L14.2 15.5L18.9 14.8L21 10.5Z" stroke="#3730A3" stroke-width="1.5" stroke-linejoin="round" fill="#EEF2FF"/>
+  <text x="35" y="22.5" fill="#0B0D21" font-family="'Google Sans', system-ui, sans-serif" font-size="13" font-weight="600">Stars</text>
+</svg>

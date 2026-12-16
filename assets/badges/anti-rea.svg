@@ -1,0 +1,5 @@
+<svg width="124" height="36" viewBox="0 0 124 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.6" y="0.6" width="122.8" height="34.8" rx="17.4" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
+  <path d="M21 11L27 13.5V18C27 21.8 24.4 24.8 21 26C17.6 24.8 15 21.8 15 18V13.5L21 11Z" stroke="#3730A3" stroke-width="1.5" fill="#EEF2FF"/>
+  <text x="36" y="22.5" fill="#0B0D21" font-family="'Google Sans', system-ui, sans-serif" font-size="13" font-weight="600">Anti-REA</text>
+</svg>

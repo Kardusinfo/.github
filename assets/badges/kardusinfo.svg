@@ -1,0 +1,5 @@
+<svg width="132" height="36" viewBox="0 0 132 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect x="0.6" y="0.6" width="130.8" height="34.8" rx="17.4" fill="#3730A3" stroke="#3730A3" stroke-width="1.2"/>
+  <g transform="translate(13, 9) scale(0.14)"><path d="M 20 30 A 10 10 0 0 1 40 30 L 40 58 C 40 66 44 68 50 62 L 91 21 A 10 10 0 0 1 105 35 L 37 103 A 10 10 0 0 1 20 96 Z" fill="#FFFFFF"/><path d="M 91 75 L 105 89 A 10 10 0 0 1 91 103 L 77 89 A 10 10 0 0 1 91 75 Z" fill="#A5B4FC"/></g>
+  <text x="37" y="22.5" fill="#FFFFFF" font-family="'Google Sans', system-ui, sans-serif" font-size="13" font-weight="600">Kardusinfo</text>
+</svg>
