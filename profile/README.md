@@ -1,14 +1,20 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/header.svg?v=2" alt="Kardusinfo" width="100%" />
+  <img src="https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/header.svg?v=3" alt="Kardusinfo" width="100%" />
 </p>
 
-Kardusinfo is a software engineering studio building mobile applications, backend services, and AI-assisted workflows for enterprise, event ticketing, and property platforms.
+**Kardusinfo** is a software engineering partner for companies looking to digitalize operations, optimize existing systems, and ship reliable web, mobile, and AI-assisted workflows.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/capabilities.svg?v=1" alt="Kardusinfo Engineering Capabilities" width="100%" />
+  <img src="https://raw.githubusercontent.com/Kardusinfo/.github/main/assets/capabilities.svg?v=2" alt="Kardusinfo Engineering Capabilities" width="100%" />
 </p>
 
-## Active Systems
+## What We Do for Clients
+
+- **Business Digitalization:** Turn manual operations—ticketing, event registration, property management, travel booking, and field reporting—into structured web and mobile platforms.
+- **System & Workflow Optimization:** Refactor slow APIs, automate repetitive admin tasks via WhatsApp/AI channels, and consolidate fragmented tools into one maintainable codebase.
+- **Production Delivery:** End-to-end engineering from architecture blueprint and UI design systems to hardened mobile releases (Anti-REA) and automated CI/CD.
+
+## Active Client & Product Systems
 
 ### TopKarir Global
 | Repository | Stack | Scope |
@@ -46,3 +52,8 @@ Kardusinfo is a software engineering studio building mobile applications, backen
 - **Mobile Security (Anti-REA):** `flutter_secure_storage`, SSL pinning, `--obfuscate`, `FLAG_SECURE`, and release-gate checks.
 - **API Reliability:** Strongly typed services in Go and Rust with explicit schema validation.
 - **Automated Delivery:** GitHub Actions CI/CD for linting, builds, and environment deployments.
+
+## Work With Us
+
+- **Website:** [kardusinfo.com](https://kardusinfo.com)
+- **Email:** [kardusinfo.com@gmail.com](mailto:kardusinfo.com@gmail.com)
