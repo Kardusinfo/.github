@@ -43,8 +43,8 @@
 | :--- | :--- | :--- |
 | `manasaga-property-fe` | `TypeScript` | Mobile-first PropTech frontend for Manasaga Property |
 | `manasaga-property-be` | `TypeScript` | PropTech backend API |
-| `DimasTravel` | `TypeScript` | Travel booking and tour web application |
-| `sitea_app` | `Dart` | Seagate data management mobile application |
+| `dimas-travel-web` | `TypeScript` | Travel booking and tour web application |
+| `sitea-mobile` | `Dart` | Seagate data management mobile application |
 | `kardusinfo-brand-system` | `Design` | Brand guidelines, tokens, and visual assets |
 
 ## Engineering Standards
