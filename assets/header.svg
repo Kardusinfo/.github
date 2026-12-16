@@ -31,48 +31,61 @@
   <text x="148" y="98" fill="#0B0D21" font-family="'Quicksand', 'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="38" font-weight="700" letter-spacing="-0.8">Kardusinfo</text>
   <text x="148" y="128" fill="#334155" font-family="'Google Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="400">Engineering Partner for High-Scale Digital Systems</text>
 
-  <!-- Right: Immersive Floating Mindmap (no outer card) -->
-  <g transform="translate(760, 34)">
-    <path d="M 96 76 C 148 76, 148 26, 204 26" stroke="#C7D2FE" stroke-width="2" fill="none" stroke-linecap="round"/>
-    <path d="M 96 76 C 140 76, 160 76, 204 76" stroke="#6366F1" stroke-width="2" fill="none" stroke-linecap="round"/>
-    <path d="M 96 76 C 148 76, 148 126, 204 126" stroke="#C7D2FE" stroke-width="2" fill="none" stroke-linecap="round"/>
+  <!-- Right: Orbital Space Mindmap (staggered, asymmetric, no outer card) -->
+  <g transform="translate(730, 26)">
+    <!-- Subtle orbital rings -->
+    <circle cx="64" cy="82" r="56" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="3 5" fill="none"/>
+    <circle cx="64" cy="82" r="118" stroke="#C7D2FE" stroke-width="1" stroke-dasharray="4 6" fill="none" opacity="0.65"/>
+    <circle cx="64" cy="82" r="184" stroke="#E2E8F0" stroke-width="1" stroke-dasharray="2 6" fill="none" opacity="0.5"/>
 
-    <circle cx="96" cy="76" r="3.5" fill="#6366F1"/>
-    <circle cx="204" cy="26" r="3" fill="#3730A3"/>
-    <circle cx="204" cy="76" r="3" fill="#6366F1"/>
-    <circle cx="204" cy="126" r="3" fill="#4F46E5"/>
+    <!-- Tiny constellation stars -->
+    <path d="M150 18 L151.5 22.5 L156 24 L151.5 25.5 L150 30 L148.5 25.5 L144 24 L148.5 22.5 Z" fill="#A5B4FC"/>
+    <path d="M388 46 L389 49 L392 50 L389 51 L388 54 L387 51 L384 50 L387 49 Z" fill="#6366F1" opacity="0.7"/>
+    <circle cx="132" cy="144" r="2" fill="#A5B4FC"/>
+    <circle cx="372" cy="136" r="1.5" fill="#C7D2FE"/>
 
-    <!-- Center Hub Node -->
-    <circle cx="52" cy="76" r="38" fill="#EEF2FF" opacity="0.7"/>
-    <rect x="12" y="54" width="84" height="44" rx="22" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
-    <g transform="translate(24, 67) scale(0.14)">
+    <!-- Sweeping orbital curves -->
+    <path d="M 116 82 C 152 82, 152 24, 196 24" stroke="#C7D2FE" stroke-width="1.75" fill="none" stroke-linecap="round"/>
+    <path d="M 116 82 C 166 82, 186 78, 236 78" stroke="#6366F1" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <path d="M 116 82 C 142 82, 140 134, 176 134" stroke="#C7D2FE" stroke-width="1.75" fill="none" stroke-linecap="round"/>
+
+    <!-- Anchor dots -->
+    <circle cx="116" cy="82" r="3.5" fill="#6366F1"/>
+    <circle cx="196" cy="24" r="3" fill="#3730A3"/>
+    <circle cx="236" cy="78" r="3.5" fill="#6366F1"/>
+    <circle cx="176" cy="134" r="3" fill="#4F46E5"/>
+
+    <!-- Center Hub Node: KStudio (wider pill with clean padding) -->
+    <circle cx="64" cy="82" r="42" fill="#EEF2FF" opacity="0.75"/>
+    <rect x="12" y="60" width="104" height="44" rx="22" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.5"/>
+    <g transform="translate(26, 73) scale(0.14)">
       <path d="M 20 30 A 10 10 0 0 1 40 30 L 40 58 C 40 66 44 68 50 62 L 91 21 A 10 10 0 0 1 105 35 L 37 103 A 10 10 0 0 1 20 96 Z" fill="#3730A3"/>
       <path d="M 91 75 L 105 89 A 10 10 0 0 1 91 103 L 77 89 A 10 10 0 0 1 91 75 Z" fill="#6366F1"/>
     </g>
-    <text x="48" y="80" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12.5" font-weight="600">KStudio</text>
+    <text x="52" y="86" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="13" font-weight="600">KStudio</text>
 
-    <!-- Branch 1: Digitalize Business (Briefcase/Building icon) -->
-    <rect x="204" y="10" width="168" height="32" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
-    <g transform="translate(218, 19)" stroke="#3730A3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Branch 1 (upper-right): Digitalize Business -->
+    <rect x="196" y="8" width="166" height="32" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
+    <g transform="translate(210, 17)" stroke="#3730A3" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
       <rect x="1" y="3.5" width="12" height="9" rx="2"/>
       <path d="M5 3.5V2a1 1 0 0 1 1-1h2a1 1 0 0 1 1 1v1.5"/>
     </g>
-    <text x="238" y="30" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="500">Digitalize Business</text>
+    <text x="230" y="28" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="500">Digitalize Business</text>
 
-    <!-- Branch 2: Immersive UI/UX (Layers/Spark icon) -->
-    <rect x="204" y="60" width="168" height="32" rx="16" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.4"/>
-    <g transform="translate(218, 69)" stroke="#6366F1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Branch 2 (outer-right): Immersive UI/UX -->
+    <rect x="236" y="62" width="160" height="32" rx="16" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.4"/>
+    <g transform="translate(250, 71)" stroke="#6366F1" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
       <polygon points="7 1 13 4.5 7 8 1 4.5 7 1"/>
       <polyline points="1 9.5 7 13 13 9.5"/>
     </g>
-    <text x="238" y="80" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="600">Immersive UI/UX</text>
+    <text x="270" y="82" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="600">Immersive UI/UX</text>
 
-    <!-- Branch 3: AI Workflows (Spark icon) -->
-    <rect x="204" y="110" width="168" height="32" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
-    <g transform="translate(218, 119)" stroke="#4F46E5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
+    <!-- Branch 3 (lower-staggered): AI Workflows -->
+    <rect x="176" y="118" width="144" height="32" rx="16" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
+    <g transform="translate(190, 127)" stroke="#4F46E5" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" fill="none">
       <path d="M7 1L8.5 5.5L13 7L8.5 8.5L7 13L5.5 8.5L1 7L5.5 5.5L7 1Z"/>
     </g>
-    <text x="238" y="130" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="500">AI Workflows</text>
+    <text x="210" y="138" fill="#0B0D21" font-family="'Google Sans', sans-serif" font-size="12" font-weight="500">AI Workflows</text>
   </g>
 
   <!-- Bottom metadata bar -->
